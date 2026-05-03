@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ผศ.ดร.ศรุติ อัศวเรืองสุข | Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome สำหรับ ไอคอน -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Prompt -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1e3a8a', // Blue 900
+                        secondary: '#3b82f6', // Blue 500
+                        accent: '#f59e0b', // Amber 500
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f8fafc;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="font-bold text-xl text-primary">Dr.Sarutte</span>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-slate-600 hover:text-primary font-medium transition">หน้าแรก</a>
+                    <a href="#about" class="text-slate-600 hover:text-primary font-medium transition">ประวัติ</a>
+                    <a href="#expertise" class="text-slate-600 hover:text-primary font-medium transition">ความเชี่ยวชาญ</a>
+                    <a href="#research" class="text-slate-600 hover:text-primary font-medium transition">ผลงาน</a>
+                    <a href="#experience" class="text-slate-600 hover:text-primary font-medium transition">ประสบการณ์</a>
+                    <a href="#contact" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-secondary transition shadow-md">ติดต่อ</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary rounded-md">หน้าแรก</a>
+                <a href="#about" class="block px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary rounded-md">ประวัติ</a>
+                <a href="#expertise" class="block px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary rounded-md">ความเชี่ยวชาญ</a>
+                <a href="#research" class="block px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary rounded-md">ผลงาน</a>
+                <a href="#experience" class="block px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-primary rounded-md">ประสบการณ์</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-12 md:pt-32 md:pb-24 hero-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center">
+            <div class="w-full md:w-3/5 text-center md:text-left mt-8 md:mt-0">
+                <p class="text-accent font-semibold tracking-wide mb-2">อาจารย์ประจำสาขาวิชาคอมพิวเตอร์ศึกษา</p>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4">
+                    ผศ.ดร.ศรุติ <br class="hidden md:block" />อัศวเรืองสุข
+                </h1>
+                <p class="text-xl md:text-2xl font-light text-blue-100 mb-6">
+                    ผู้เชี่ยวชาญด้านวิศวกรรมคอมพิวเตอร์, Data Science และผู้นำเชิงกลยุทธ์ด้านเทคโนโลยีการศึกษา
+                </p>
+                <p class="italic text-lg text-blue-200 mb-8 border-l-4 border-accent pl-4 py-1">
+                    "มุ่งเน้นการขับเคลื่อนเทคโนโลยีด้วยการลงมือทำจริงและการวางแผนเชิงกลยุทธ์"
+                </p>
+            </div>
+            <div class="w-full md:w-2/5 flex justify-center">
+                <!-- รูปโปรไฟล์ -->
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-white/30 overflow-hidden shadow-2xl bg-slate-200 flex items-center justify-center relative">
+                    <img src="https://github.com/sarutte/img/blob/main/364119358_7230610830286702_8481543858273234191_n.jpg?raw=true" alt="ผศ.ดร.ศรุติ" class="w-full h-full object-cover relative z-10" style="object-position: center 10%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary mb-2">ประวัติส่วนตัว</h2>
+                <div class="h-1 w-20 bg-accent mx-auto rounded"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-slate-800">นักวิชาการ & ผู้นำเชิงปฏิบัติ</h3>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        ผมเป็นอาจารย์ประจำสาขาวิชาคอมพิวเตอร์ศึกษา คณะครุศาสตร์ มหาวิทยาลัยราชภัฏอุดรธานี สำเร็จการศึกษาระดับปริญญาเอก สาขาวิชาวิศวกรรมคอมพิวเตอร์ จากมหาวิทยาลัยขอนแก่น
+                    </p>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        สไตล์การทำงานของผมคือการเป็น <span class="font-semibold text-primary">"ผู้นำเชิงกลยุทธ์" (Strategic Leader)</span> ที่เน้นการปฏิบัติและการแก้ปัญหาจริง นอกเหนือจากงานวิชาการแล้ว ผมยังมีความหลงใหลในการขับเคลื่อนวงการอีสปอร์ต โดยปัจจุบันดำรงตำแหน่งนายทะเบียนชมรมอีสปอร์ตจังหวัดอุดรธานี และเป็นผู้จัดการ/โค้ชให้กับทีมนักศึกษามหาวิทยาลัย (RoV, Free Fire, MLBB)
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-slate-50 p-6 rounded-xl shadow-sm border border-slate-100 text-center hover:shadow-md transition">
+                        <i class="fas fa-graduation-cap text-3xl text-secondary mb-3"></i>
+                        <h4 class="font-semibold text-lg">ป.เอก</h4>
+                        <p class="text-sm text-slate-500">วิศวกรรมคอมพิวเตอร์<br>ม.ขอนแก่น</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-xl shadow-sm border border-slate-100 text-center hover:shadow-md transition">
+                        <i class="fas fa-university text-3xl text-secondary mb-3"></i>
+                        <h4 class="font-semibold text-lg">อาจารย์ประจำ</h4>
+                        <p class="text-sm text-slate-500">มรภ.อุดรธานี</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-xl shadow-sm border border-slate-100 text-center hover:shadow-md transition">
+                        <i class="fas fa-gamepad text-3xl text-secondary mb-3"></i>
+                        <h4 class="font-semibold text-lg">Esports</h4>
+                        <p class="text-sm text-slate-500">ผู้จัดการทีม & นายทะเบียน</p>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-xl shadow-sm border border-slate-100 text-center hover:shadow-md transition">
+                        <i class="fas fa-microphone-alt text-3xl text-secondary mb-3"></i>
+                        <h4 class="font-semibold text-lg">วิทยากร</h4>
+                        <p class="text-sm text-slate-500">AI & Data Science</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary mb-2">ความเชี่ยวชาญ</h2>
+                <div class="h-1 w-20 bg-accent mx-auto rounded"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Skill 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-brain text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">AI & Machine Learning</h3>
+                    <p class="text-slate-600 text-sm">
+                        เชี่ยวชาญสถาปัตยกรรมโมเดล Convolutional Neural Networks (CNN), YOLO Object Detection และ Extreme Learning Machines (ELM)
+                    </p>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-robot text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Generative AI for Ed.</h3>
+                    <p class="text-slate-600 text-sm">
+                        ประยุกต์ใช้ AI เพื่อการศึกษาและการทำงาน เช่น Gemini, NotebookLM, Canva AI และ Google Opal
+                    </p>
+                </div>
+
+                <!-- Skill 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-database text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Data Science & IT</h3>
+                    <p class="text-slate-600 text-sm">
+                        การจัดการข้อมูล, ฐานข้อมูล และพัฒนาระบบอัตโนมัติ (Workflow) ด้วย AppSheet และ Google Workspace
+                    </p>
+                </div>
+
+                <!-- Skill 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-headset text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Esports Management</h3>
+                    <p class="text-slate-600 text-sm">
+                        บริหารจัดการทีม, วางกลยุทธ์การแข่งขัน และจัดการงบประมาณนักกีฬาระดับภูมิภาค
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Publications Section -->
+    <section id="research" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary mb-2">ผลงานวิชาการและงานวิจัย</h2>
+                <div class="h-1 w-20 bg-accent mx-auto rounded"></div>
+            </div>
+            <div class="space-y-6">
+                <!-- Research Item 1 -->
+                <div class="flex flex-col md:flex-row bg-slate-50 rounded-2xl overflow-hidden shadow-md border border-slate-100 transition hover:shadow-lg">
+                    <div class="md:w-1/4 bg-primary text-white p-6 flex flex-col justify-center items-center text-center">
+                        <i class="fas fa-file-alt text-4xl mb-2 text-accent"></i>
+                        <span class="font-semibold text-lg">บทความวิจัย</span>
+                        <span class="text-xs bg-white text-primary px-2 py-1 rounded mt-2">วารสารนานาชาติ</span>
+                    </div>
+                    <div class="md:w-3/4 p-6 flex flex-col justify-center">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Fast and robust online-learning facial expression recognition and innate novelty detection capability of extreme learning algorithms</h3>
+                        <p class="text-slate-600 text-sm">งานวิจัยที่ตีพิมพ์ในวารสาร Progress in Artificial Intelligence มุ่งเน้นการพัฒนาระบบรู้จำการแสดงออกทางใบหน้าด้วย Machine Learning แบบออนไลน์ที่มีความรวดเร็วและแม่นยำ</p>
+                    </div>
+                </div>
+
+                <!-- Research Item 2 -->
+                <div class="flex flex-col md:flex-row bg-slate-50 rounded-2xl overflow-hidden shadow-md border border-slate-100 transition hover:shadow-lg">
+                    <div class="md:w-1/4 bg-secondary text-white p-6 flex flex-col justify-center items-center text-center">
+                        <i class="fas fa-microchip text-4xl mb-2 text-white"></i>
+                        <span class="font-semibold text-lg">บทความวิจัย</span>
+                        <span class="text-xs bg-white text-secondary px-2 py-1 rounded mt-2">วารสารนานาชาติ (2023)</span>
+                    </div>
+                    <div class="md:w-3/4 p-6 flex flex-col justify-center">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">A progressive learning for structural tolerance online sequential extreme learning machine</h3>
+                        <p class="text-slate-600 text-sm">ตีพิมพ์ในวารสาร TELKOMNIKA งานวิจัยนี้พัฒนากระบวนการเรียนรู้ของโมเดล Extreme Learning Machine (ELM) ให้รองรับการเรียนรู้ข้อมูลแบบต่อเนื่องและทนทานต่อการเปลี่ยนแปลงเชิงโครงสร้าง</p>
+                    </div>
+                </div>
+
+                <!-- Research Item 3 -->
+                <div class="flex flex-col md:flex-row bg-slate-50 rounded-2xl overflow-hidden shadow-md border border-slate-100 transition hover:shadow-lg">
+                    <div class="md:w-1/4 bg-slate-700 text-white p-6 flex flex-col justify-center items-center text-center">
+                        <i class="fas fa-network-wired text-4xl mb-2 text-accent"></i>
+                        <span class="font-semibold text-lg">บทความวิจัย</span>
+                        <span class="text-xs bg-white text-slate-700 px-2 py-1 rounded mt-2">วารสารระดับชาติ (2019)</span>
+                    </div>
+                    <div class="md:w-3/4 p-6 flex flex-col justify-center">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Identity activation structural tolerance online sequential circular extreme learning machine for highly dimensional data</h3>
+                        <p class="text-slate-600 text-sm">ตีพิมพ์ใน Engineering and Applied Science Research นำเสนอสถาปัตยกรรม Machine Learning แบบใหม่ที่มีประสิทธิภาพสูงในการจัดการและประมวลผลข้อมูลที่มีมิติสูง</p>
+                    </div>
+                </div>
+
+                <!-- Research Item 4 (App) -->
+                <div class="flex flex-col md:flex-row bg-slate-50 rounded-2xl overflow-hidden shadow-md border border-slate-100 transition hover:shadow-lg">
+                    <div class="md:w-1/4 bg-teal-600 text-white p-6 flex flex-col justify-center items-center text-center">
+                        <i class="fas fa-mobile-alt text-4xl mb-2 text-white"></i>
+                        <span class="font-semibold text-lg">งานวิจัยประยุกต์</span>
+                        <span class="text-xs bg-white text-teal-600 px-2 py-1 rounded mt-2">วารสารระดับชาติ (2024)</span>
+                    </div>
+                    <div class="md:w-3/4 p-6 flex flex-col justify-center">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">การพัฒนาแอปพลิเคชันในการจัดการเรียนรู้และการจัดการสิ่งแวดล้อมและแหล่งโบราณคดีในจังหวัดหนองคาย</h3>
+                        <p class="text-slate-600 text-sm">งานวิจัยเชิงประยุกต์ด้านเทคโนโลยีการศึกษา เพื่อออกแบบและพัฒนาแอปพลิเคชันที่ช่วยส่งเสริมการเรียนรู้เชิงพื้นที่ ทั้งด้านประวัติศาสตร์ สิ่งแวดล้อม และโบราณคดี</p>
+                    </div>
+                </div>
+
+                <!-- Book Item -->
+                <div class="flex flex-col md:flex-row bg-slate-50 rounded-2xl overflow-hidden shadow-md border border-slate-100 transition hover:shadow-lg">
+                    <div class="md:w-1/4 bg-accent text-white p-6 flex flex-col justify-center items-center text-center">
+                        <i class="fas fa-book text-4xl mb-2 text-white"></i>
+                        <span class="font-semibold text-lg">ตำราวิชาการ</span>
+                        <span class="text-xs bg-white text-accent px-2 py-1 rounded mt-2">กำลังดำเนินการ</span>
+                    </div>
+                    <div class="md:w-3/4 p-6 flex flex-col justify-center">
+                        <h3 class="text-xl font-bold text-slate-800 mb-2">Foundations of Data Science and Information Technology</h3>
+                        <p class="text-slate-600 text-sm">ตำราที่รวบรวมเนื้อหาเชิงลึกและพื้นฐานที่สำคัญเกี่ยวกับวิทยาการข้อมูล, เทคโนโลยีสารสนเทศ, Machine Learning, CNNs และ YOLO สำหรับการศึกษาในระดับอุดมศึกษา</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Speaker Section -->
+    <section id="experience" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary mb-2">ประสบการณ์และการเป็นวิทยากร</h2>
+                <div class="h-1 w-20 bg-accent mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Management Experience -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6 flex items-center text-slate-800">
+                        <i class="fas fa-briefcase text-secondary mr-3"></i> ประสบการณ์การทำงาน
+                    </h3>
+                    <div class="space-y-6 border-l-2 border-blue-200 ml-3 pl-6">
+                        <div class="relative">
+                            <div class="absolute -left-[31px] bg-white border-2 border-secondary w-4 h-4 rounded-full mt-1.5"></div>
+                            <h4 class="text-lg font-bold text-primary">อาจารย์ประจำ</h4>
+                            <p class="text-sm font-medium text-slate-500 mb-1">สาขาวิชาคอมพิวเตอร์ศึกษา คณะครุศาสตร์ มหาวิทยาลัยราชภัฏอุดรธานี</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute -left-[31px] bg-white border-2 border-secondary w-4 h-4 rounded-full mt-1.5"></div>
+                            <h4 class="text-lg font-bold text-primary">รองผู้อำนวยการ</h4>
+                            <p class="text-sm font-medium text-slate-500 mb-1">สำนักวิทยบริการและเทคโนโลยีสารสนเทศ (มิ.ย. 2565 - มิ.ย. 2568)</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute -left-[31px] bg-white border-2 border-secondary w-4 h-4 rounded-full mt-1.5"></div>
+                            <h4 class="text-lg font-bold text-primary">ผู้จัดการทีมอีสปอร์ตมหาวิทยาลัย</h4>
+                            <p class="text-sm font-medium text-slate-500 mb-1">ควบคุมทีมนักกีฬา UDRU (สีสวาดเกมส์ ฯลฯ)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Speaker Experience -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6 flex items-center text-slate-800">
+                        <i class="fas fa-chalkboard-teacher text-accent mr-3"></i> หัวข้อบรรยายและวิทยากร
+                    </h3>
+                    <div class="grid gap-4">
+                        <div class="bg-white p-5 rounded-lg shadow border-l-4 border-accent">
+                            <h4 class="font-bold text-slate-800 mb-1">การประยุกต์ใช้ Generative AI ในการจัดการเรียนการสอน</h4>
+                            <p class="text-sm text-slate-600">ให้ความรู้และฝึกปฏิบัติการใช้เครื่องมือ AI สมัยใหม่เพื่อลดภาระงานและเพิ่มประสิทธิภาพการสอน</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-lg shadow border-l-4 border-secondary">
+                            <h4 class="font-bold text-slate-800 mb-1">Data Science และระบบอัตโนมัติ (Automated Workflows)</h4>
+                            <p class="text-sm text-slate-600">การอบรมเชิงปฏิบัติการด้านการจัดการข้อมูลและการสร้างระบบด้วย AppSheet & Google Workspace</p>
+                        </div>
+                        <!-- สามารถเพิ่มรายการวิทยากรตรงนี้ได้ -->
+                        <div class="bg-slate-100 p-5 rounded-lg border border-dashed border-slate-300 text-center">
+                            <p class="text-sm text-slate-500 italic">+ รับเชิญบรรยายในหัวข้อ AI, เทคโนโลยีการศึกษา และการประยุกต์ใช้เทคโนโลยี</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-primary text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-8">ติดต่อ</h2>
+            <p class="text-blue-200 mb-10 text-lg">หากท่านสนใจเชิญเป็นวิทยากร หรือปรึกษาด้านวิชาการ, AI และโครงการด้านเทคโนโลยี สามารถติดต่อได้ตามช่องทางด้านล่าง</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 max-w-2xl mx-auto">
+                <div class="bg-white/10 p-6 rounded-xl backdrop-blur-sm border border-white/20 hover:bg-white/20 transition">
+                    <i class="fas fa-envelope text-3xl mb-4 text-accent"></i>
+                    <h4 class="font-semibold mb-2">อีเมล</h4>
+                    <p class="text-sm text-blue-100">sarutte@udru.ac.th</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-xl backdrop-blur-sm border border-white/20 hover:bg-white/20 transition">
+                    <i class="fas fa-map-marker-alt text-3xl mb-4 text-accent"></i>
+                    <h4 class="font-semibold mb-2">หน่วยงาน</h4>
+                    <p class="text-sm text-blue-100">สาขาคอมพิวเตอร์ศึกษา คณะครุศาสตร์</p>
+                    <p class="text-xs text-blue-200 mt-1">มหาวิทยาลัยราชภัฏอุดรธานี</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-8 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2024 Asst. Prof. Dr. Sarutte Atsawaruangsuk. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script สำหรับ Mobile Menu และ Sticky Navbar -->
+    <script>
+        // Mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar shadow on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 10) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('py-2');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.add('py-2');
+            }
+        });
+    </script>
+</body>
+</html>
